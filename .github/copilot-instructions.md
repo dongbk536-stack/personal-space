@@ -1,0 +1,4 @@
+- 技术栈：Next.js + TypeScript。
+- 优先保持单页求职展示结构，不随意增加复杂功能。
+- 样式集中在 `app/globals.css`，内容集中在 `app/page.tsx`。
+- 修改时优先最小变更，保持可在 Vercel 直接部署。
